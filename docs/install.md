@@ -13,11 +13,11 @@ Or inside a session: `/plugin marketplace add luminpdf/what-if-explorer`, then `
 As a plain skill: copy `skills/what-if-explorer` into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
 
 ## Claude apps (claude.ai, Claude Desktop, Cowork)
-1. Download `what-if-explorer-skill-0.1.0.zip` from the latest release.
+1. Download `what-if-explorer-skill-0.1.1.zip` from the latest release.
 2. Open **Customize → Skills**, choose **Add → Upload skill**, and select the zip.
 3. Make sure the skill is turned on. On Team and Enterprise plans an admin may need to allow skill uploads.
 
-The plugin zip (`what-if-explorer-plugin-0.1.0.zip`) can also be uploaded under **Customize → Plugins → Add → Upload plugin**, or the GitHub repository can be added as a marketplace there.
+The plugin zip (`what-if-explorer-plugin-0.1.1.zip`) can also be uploaded under **Customize → Plugins → Add → Upload plugin**, or the GitHub repository can be added as a marketplace there.
 
 ## Other assistants that support Agent Skills
 With the skills CLI:

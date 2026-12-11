@@ -1,11 +1,11 @@
 ---
 name: what-if-explorer
-description: Finds overlooked assumptions, what-if questions and counterintuitive outcomes grounded in real events. Use when someone weighs a plan, agreement, design or decision, or asks what they may have missed.
+description: Explores what someone may have missed before a decision - what-if questions, overlooked or counterintuitive assumptions, and real events with the same causal mechanism. Use whenever a person weighs, is about to sign, commit to or launch something (contract, lease, job offer, plan, proposal, product, architecture, pricing, strategy), or asks what they haven't considered, what could happen, or whether an unlikely outcome is possible. Any language.
 license: MIT; Reality Library content CC-BY-4.0
 metadata:
   display-name: What-if Explorer
   tagline: Explore beyond the obvious.
-  version: "0.1.0"
+  version: "0.1.1"
   homepage: https://github.com/luminpdf/what-if-explorer
 ---
 

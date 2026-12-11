@@ -61,7 +61,8 @@ More examples (rental agreement, product growth, engineering, pricing, employmen
 | Host | Status |
 |---|---|
 | Claude Code | Tested (2.1.133, Sonnet): the plugin and skill load, and the skill activated on its own for 6 of 6 exploration prompts and stayed out of 4 of 4 unrelated ones ([details](benchmarks/ACTIVATION.md)) |
-| claude.ai, Claude Desktop, Cowork | Built to the documented skill and plugin upload format; not yet tested |
+| claude.ai | Tested: the plugin zip uploads, and from version 0.1.1 the skill activates on its own for a natural question (version 0.1.0 needed the skill to be named) |
+| Claude Desktop, Cowork | Same plugin upload format as claude.ai; not yet tested |
 | Other Agent Skills hosts (`npx skills add`) | Follows the [Agent Skills specification](https://agentskills.io/specification); not yet tested |
 
 Tell us in an issue if you try it elsewhere.
@@ -88,4 +89,4 @@ Tell us what worked and what didn't: [open an issue](https://github.com/luminpdf
 
 Instructions and methodology: [MIT](LICENSE). Reality Library content: [CC BY 4.0](LICENSE-REALITY-LIBRARY.md).
 
-Made by [Lumin](https://www.luminpdf.com). Version 0.1.0.
+Made by [Lumin](https://www.luminpdf.com). Version 0.1.1.

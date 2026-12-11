@@ -1,6 +1,6 @@
 {
   "name": "Reality Library",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "note": "One entry per verified case. Pick cases by causal mechanism and enabling conditions, never by topic, then read only the matching files.",
   "cases": [
     {
