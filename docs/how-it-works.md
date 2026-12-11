@@ -15,7 +15,7 @@ Overlooked or counter-intuitive conditions that can be true under specific circu
 - **Cross-domain:** transfer mechanisms, not surface similarity. A traffic paradox can explain a software architecture.
 
 ## Reality Library
-39 real events with unexpected outcomes, each with its broken assumption, causal mechanism, enabling conditions, abstract pattern, contexts where it may transfer, and public sources. They are organised around 8 causal patterns.
+59 real events with unexpected outcomes, each with its broken assumption, causal mechanism, enabling conditions, abstract pattern, contexts where it may transfer, and public sources. They are organised around 8 causal patterns.
 
 - Only cases marked `verified` are published. "Verified" means an automated check confirmed that each source page exists and contains the claim's key terms. It is a plausibility check, not a review by a person.
 - The assistant reads a small index first and opens only the 2–4 cases whose mechanism fits, so the whole library is never loaded at once.

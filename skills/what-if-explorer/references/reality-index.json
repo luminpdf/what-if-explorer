@@ -1,8 +1,44 @@
 {
   "name": "Reality Library",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "note": "One entry per verified case. Pick cases by causal mechanism and enabling conditions, never by topic, then read only the matching files.",
   "cases": [
+    {
+      "id": "adobe-creative-cloud-2013",
+      "title": "Adobe moves to Creative Cloud subscriptions (2013)",
+      "pattern": "Protest without exit",
+      "mechanism": "professionals depended on the tools and had few alternatives; protest was easy, while switching tools was costly",
+      "conditions": [
+        "customers deeply dependent on the product",
+        "few close substitutes",
+        "willingness to accept a short-term dip"
+      ],
+      "contexts": [
+        "SaaS and subscription pricing",
+        "Licence and renewal terms",
+        "Software purchase versus subscription decisions",
+        "Vendor lock-in in contracts"
+      ],
+      "file": "reality-cases/adobe-creative-cloud-2013.md"
+    },
+    {
+      "id": "amazon-hq2-nyc-2019",
+      "title": "Amazon HQ2 New York withdrawal (2019)",
+      "pattern": "Sweetener becomes the target",
+      "mechanism": "the incentives that made the deal attractive also made it a public target; stakeholders outside the agreement could still block or sour it",
+      "conditions": [
+        "large public subsidies",
+        "local groups not party to the deal",
+        "a deal that needs ongoing public approval"
+      ],
+      "contexts": [
+        "Government incentive and subsidy deals",
+        "Office location and lease decisions",
+        "Community and stakeholder risk",
+        "Partnership agreements"
+      ],
+      "file": "reality-cases/amazon-hq2-nyc-2019.md"
+    },
     {
       "id": "aol-time-warner-2001",
       "title": "AOL Time Warner merger (2001)",
@@ -36,6 +72,24 @@
         "Supply contracts"
       ],
       "file": "reality-cases/banksy-shredded.md"
+    },
+    {
+      "id": "blockbuster-netflix-2000",
+      "title": "Blockbuster declines to buy Netflix (2000)",
+      "pattern": "Incumbent dismisses the replacement",
+      "mechanism": "the incumbent earned money from the very model the newcomer made obsolete (store rentals, late fees); by the time the threat was obvious, the newcomer had the customers and the know-how",
+      "conditions": [
+        "revenue depends on a model a newcomer can bypass",
+        "the newcomer looks too small to matter",
+        "switching for customers is cheap"
+      ],
+      "contexts": [
+        "Partnership and acquisition offers",
+        "Exclusive distribution agreements",
+        "Long-term strategy and pricing reviews",
+        "Business plans that assume a stable market"
+      ],
+      "file": "reality-cases/blockbuster-netflix-2000.md"
     },
     {
       "id": "braess-road-removal",
@@ -236,6 +290,24 @@
       "file": "reality-cases/hawthorne-works.md"
     },
     {
+      "id": "hoover-free-flights-1992",
+      "title": "Hoover free flights promotion (1992)",
+      "pattern": "Reward outweighs the product",
+      "mechanism": "the reward was worth more than the product, so people bought the product to get the reward; no cap on take-up turned a marketing cost into an open liability",
+      "conditions": [
+        "a reward worth more than the purchase",
+        "no limit on redemptions",
+        "terms that are easy to meet"
+      ],
+      "contexts": [
+        "Promotions and referral programmes",
+        "Contract terms with uncapped liability",
+        "Pricing and discount offers",
+        "Partner incentive schemes"
+      ],
+      "file": "reality-cases/hoover-free-flights-1992.md"
+    },
+    {
       "id": "ikea-effect",
       "title": "The IKEA effect (2011)",
       "pattern": "Effort increases perceived value",
@@ -270,6 +342,24 @@
       "file": "reality-cases/inverted-jenny.md"
     },
     {
+      "id": "jcpenney-fair-pricing-2012",
+      "title": "J. C. Penney drops sales and coupons (2012)",
+      "pattern": "Discount beats low price",
+      "mechanism": "shoppers valued the feeling of winning a discount, not only the final price; removing coupons removed the reason loyal customers visited",
+      "conditions": [
+        "customers trained by years of promotions",
+        "a sudden switch with no transition",
+        "a price that looks the same everywhere"
+      ],
+      "contexts": [
+        "Pricing strategy and discount policy",
+        "SaaS and subscription pricing",
+        "Changing terms for existing customers",
+        "Retail and promotion plans"
+      ],
+      "file": "reality-cases/jcpenney-fair-pricing-2012.md"
+    },
+    {
       "id": "jevons-coal",
       "title": "Jevons paradox: coal and the efficient steam engine (1865)",
       "pattern": "Efficiency increases total use",
@@ -287,6 +377,42 @@
         "Employment terms"
       ],
       "file": "reality-cases/jevons-coal.md"
+    },
+    {
+      "id": "jimmy-johns-noncompete",
+      "title": "Jimmy John's non-compete agreements",
+      "pattern": "Signed but unenforceable",
+      "mechanism": "the clause restricted far more than the business needed to protect; regulators treated it as unfair to workers with little bargaining power",
+      "conditions": [
+        "broad restrictions in standard contracts",
+        "workers with little bargaining power",
+        "public or regulatory attention"
+      ],
+      "contexts": [
+        "Employment contracts and non-compete clauses",
+        "Job offers",
+        "Contractor agreements",
+        "Standard terms of business"
+      ],
+      "file": "reality-cases/jimmy-johns-noncompete.md"
+    },
+    {
+      "id": "juicero-2017",
+      "title": "Juicero (2017)",
+      "pattern": "Solution without the problem",
+      "mechanism": "the expensive machine solved a problem the customer did not have; the core value was in the packs, which did not need the machine",
+      "conditions": [
+        "a product built around a technical feat",
+        "a cheaper way to get the same result",
+        "high price"
+      ],
+      "contexts": [
+        "Product ideas and startup plans",
+        "Hardware and subscription bundles",
+        "Investment decisions",
+        "Pricing of premium products"
+      ],
+      "file": "reality-cases/juicero-2017.md"
     },
     {
       "id": "kodak-digital",
@@ -323,6 +449,42 @@
         "Budgets and caps"
       ],
       "file": "reality-cases/leaning-tower.md"
+    },
+    {
+      "id": "leonard-v-pepsico",
+      "title": "Leonard v. Pepsico (Harrier jet, 1996)",
+      "pattern": "Joke read as an offer",
+      "mechanism": "the advert showed a price and a way to pay, the shape of a real offer; the rules allowed buying points with cash, so the joke became reachable",
+      "conditions": [
+        "a public statement with a price attached",
+        "a route to actually meet the conditions",
+        "terms that do not exclude the joke"
+      ],
+      "contexts": [
+        "Marketing claims and advertising",
+        "What counts as an offer in contracts",
+        "Promotion terms and exclusions",
+        "Sales emails and quotes"
+      ],
+      "file": "reality-cases/leonard-v-pepsico.md"
+    },
+    {
+      "id": "mars-climate-orbiter-1999",
+      "title": "Mars Climate Orbiter units mismatch (1999)",
+      "pattern": "Interface mismatch",
+      "mechanism": "each team's work was right by its own standard; the interface between them was never checked against one shared rule",
+      "conditions": [
+        "work split across teams or companies",
+        "an interface specified loosely",
+        "no end-to-end check"
+      ],
+      "contexts": [
+        "Technical specifications and interfaces",
+        "Contracts split between suppliers",
+        "System integration plans",
+        "Acceptance testing clauses"
+      ],
+      "file": "reality-cases/mars-climate-orbiter-1999.md"
     },
     {
       "id": "microwave-candy-bar",
@@ -398,6 +560,42 @@
       "file": "reality-cases/negative-oil-2020.md"
     },
     {
+      "id": "netflix-qwikster-2011",
+      "title": "Netflix Qwikster split and price rise (2011)",
+      "pattern": "Change felt as a loss",
+      "mechanism": "customers felt the change as a loss and a broken habit, not as a better-matched price; two changes at once (price and a split service) multiplied the friction",
+      "conditions": [
+        "a subscription customers use by habit",
+        "a visible price increase",
+        "extra effort imposed at the same time"
+      ],
+      "contexts": [
+        "Subscription and SaaS pricing changes",
+        "Contract renewals with new terms",
+        "Plan restructuring and bundling",
+        "Customer communication of changes"
+      ],
+      "file": "reality-cases/netflix-qwikster-2011.md"
+    },
+    {
+      "id": "new-coke-1985",
+      "title": "New Coke (1985)",
+      "pattern": "Test win, real-world loss",
+      "mechanism": "taste tests measured a sip, not identity, habit and attachment to the original; removing the original turned a product decision into a perceived loss",
+      "conditions": [
+        "customers attached to the existing version",
+        "the old version is withdrawn, not offered alongside",
+        "testing in a setting unlike real use"
+      ],
+      "contexts": [
+        "Product changes and replacements",
+        "Contract or plan migrations",
+        "User research and testing plans",
+        "Rebranding decisions"
+      ],
+      "file": "reality-cases/new-coke-1985.md"
+    },
+    {
       "id": "northeast-blackout-2003",
       "title": "Northeast blackout (2003)",
       "pattern": "Small faults cascade when warnings fail",
@@ -430,6 +628,24 @@
         "Shared facilities"
       ],
       "file": "reality-cases/open-plan-office.md"
+    },
+    {
+      "id": "pepsi-number-fever-1992",
+      "title": "Pepsi Number Fever (Philippines, 1992)",
+      "pattern": "Error becomes a promise",
+      "mechanism": "the error became a promise in the hands of hundreds of thousands of people; refusing to honour it turned a cost into a public conflict",
+      "conditions": [
+        "a public promise made at scale",
+        "an error that reaches customers before it is caught",
+        "no clear rule for errors in the terms"
+      ],
+      "contexts": [
+        "Contest and promotion terms",
+        "Pricing errors and order confirmations",
+        "Contract error and mistake clauses",
+        "Crisis plans"
+      ],
+      "file": "reality-cases/pepsi-number-fever-1992.md"
     },
     {
       "id": "play-doh-wallpaper",
@@ -482,6 +698,60 @@
         "Service-level agreements"
       ],
       "file": "reality-cases/ratchet-effect-targets.md"
+    },
+    {
+      "id": "ratner-speech-1991",
+      "title": "Gerald Ratner's \"total crap\" speech (1991)",
+      "pattern": "Words reprice the product",
+      "mechanism": "the remark reframed what customers had already bought; media turned an aside into the brand's defining message",
+      "conditions": [
+        "a product bought partly for what it signals",
+        "a quotable line from someone in charge",
+        "media attention"
+      ],
+      "contexts": [
+        "Public statements and investor talks",
+        "Employment and conduct clauses",
+        "Brand and reputation risk",
+        "Spokesperson agreements"
+      ],
+      "file": "reality-cases/ratner-speech-1991.md"
+    },
+    {
+      "id": "razor-and-blades",
+      "title": "Razor and blades model",
+      "pattern": "Profit moved to the refill",
+      "mechanism": "the cheap item locks in a stream of repeat purchases; profit moves from the first sale to the ongoing one",
+      "conditions": [
+        "a base product that needs refills or add-ons",
+        "control over who can supply the refills",
+        "customers who keep using it"
+      ],
+      "contexts": [
+        "Pricing strategy",
+        "Hardware and subscription bundles",
+        "Supplier lock-in in contracts",
+        "Total cost of ownership reviews"
+      ],
+      "file": "reality-cases/razor-and-blades.md"
+    },
+    {
+      "id": "reddit-api-2023",
+      "title": "Reddit API pricing change (2023)",
+      "pattern": "Free foundation withdrawn",
+      "mechanism": "the platform's interests changed (data for AI training, its own app); apps built entirely on another company's access had no fallback",
+      "conditions": [
+        "a business built on one platform's access",
+        "no contract guaranteeing the terms",
+        "a platform with new reasons to charge"
+      ],
+      "contexts": [
+        "API and platform dependencies",
+        "Technical architecture decisions",
+        "Partner and integration agreements",
+        "Startup business plans"
+      ],
+      "file": "reality-cases/reddit-api-2023.md"
     },
     {
       "id": "sf-rent-control-1994",
@@ -573,6 +843,24 @@
       "file": "reality-cases/suez-ever-given.md"
     },
     {
+      "id": "theranos-walgreens",
+      "title": "Theranos and its retail partner",
+      "pattern": "Borrowed due diligence",
+      "mechanism": "each party relied on the others having done the checking; secrecy was accepted as protecting a trade secret",
+      "conditions": [
+        "claims that are hard for outsiders to test",
+        "prominent backers",
+        "pressure not to miss out"
+      ],
+      "contexts": [
+        "Partnership and supplier due diligence",
+        "Investment decisions",
+        "Vendor and technology contracts",
+        "Product claims in agreements"
+      ],
+      "file": "reality-cases/theranos-walgreens.md"
+    },
+    {
       "id": "toyota-scarcity",
       "title": "The Toyota Production System, born of scarcity",
       "pattern": "Scarcity forces a better system",
@@ -587,6 +875,24 @@
         "Scope limits"
       ],
       "file": "reality-cases/toyota-scarcity.md"
+    },
+    {
+      "id": "toys-r-us-lbo",
+      "title": "Toys \"R\" Us leveraged buyout and collapse",
+      "pattern": "Fixed obligation outlasts the business case",
+      "mechanism": "fixed debt payments did not shrink when the market moved online; the debt left no room to invest when the business most needed it",
+      "conditions": [
+        "large fixed obligations",
+        "a market shifting to a new channel",
+        "little flexibility to renegotiate"
+      ],
+      "contexts": [
+        "Loans and financing agreements",
+        "Long commercial leases",
+        "Acquisition and buyout plans",
+        "Fixed-cost commitments in a business plan"
+      ],
+      "file": "reality-cases/toys-r-us-lbo.md"
     },
     {
       "id": "tylenol-recall",
@@ -625,6 +931,24 @@
       "file": "reality-cases/uk-leasehold-ground-rent.md"
     },
     {
+      "id": "unity-runtime-fee-2023",
+      "title": "Unity runtime fee (2023)",
+      "pattern": "Terms change after lock-in",
+      "mechanism": "the vendor kept the right to change its terms; developers had years of work locked into the platform, so switching was costly",
+      "conditions": [
+        "dependence on one vendor's platform",
+        "terms the vendor can change on its own",
+        "high switching costs"
+      ],
+      "contexts": [
+        "Software licence and platform terms",
+        "Vendor and supplier contracts",
+        "Unilateral change clauses",
+        "Technical architecture choices"
+      ],
+      "file": "reality-cases/unity-runtime-fee-2023.md"
+    },
+    {
       "id": "wald-bombers",
       "title": "Abraham Wald and the returning bombers (WWII)",
       "pattern": "Visible evidence points away from the risk",
@@ -658,6 +982,42 @@
         "Employment terms"
       ],
       "file": "reality-cases/wells-fargo-accounts.md"
+    },
+    {
+      "id": "wework-lease-mismatch",
+      "title": "WeWork: long leases, short memberships",
+      "pattern": "Mismatched commitments",
+      "mechanism": "the company carried long fixed obligations while its customers could leave quickly; when demand fell, the costs stayed and the income did not",
+      "conditions": [
+        "long fixed commitments on one side",
+        "short, cancellable commitments on the other",
+        "demand that can drop suddenly"
+      ],
+      "contexts": [
+        "Commercial leases and sublets",
+        "Subscription businesses with fixed costs",
+        "Coworking and flexible office contracts",
+        "Supplier contracts versus customer contracts"
+      ],
+      "file": "reality-cases/wework-lease-mismatch.md"
+    },
+    {
+      "id": "wimbledon-pandemic-insurance",
+      "title": "Wimbledon's pandemic insurance (2020)",
+      "pattern": "Rare event cover pays",
+      "mechanism": "the premium was small compared with the loss from a cancelled event; the rare event, when it came, hit everyone at once",
+      "conditions": [
+        "a rare event with a very large impact",
+        "cover bought before the risk was visible",
+        "a clause that names the event clearly"
+      ],
+      "contexts": [
+        "Force majeure and cancellation clauses",
+        "Insurance in contracts and leases",
+        "Event and venue agreements",
+        "Business continuity plans"
+      ],
+      "file": "reality-cases/wimbledon-pandemic-insurance.md"
     },
     {
       "id": "yellowstone-fires-1988",

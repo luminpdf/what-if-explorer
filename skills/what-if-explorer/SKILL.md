@@ -5,7 +5,7 @@ license: MIT; Reality Library content CC-BY-4.0
 metadata:
   display-name: What-if Explorer
   tagline: Explore beyond the obvious.
-  version: "0.1.1"
+  version: "0.1.2"
   homepage: https://github.com/luminpdf/what-if-explorer
 ---
 

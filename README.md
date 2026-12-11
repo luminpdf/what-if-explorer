@@ -4,7 +4,7 @@
 
 What-if Explorer helps people and AI assistants discover unexpected possibilities, overlooked assumptions and counter-intuitive outcomes through structured reasoning and knowledge grounded in real-world events.
 
-It is an [Agent Skill](https://agentskills.io/) and a Claude plugin. It adds no app, account, API key or server: your assistant uses its own model, guided by What-if Explorer's method and its Reality Library of 39 verified real-world cases.
+It is an [Agent Skill](https://agentskills.io/) and a Claude plugin. It adds no app, account, API key or server: your assistant uses its own model, guided by What-if Explorer's method and its Reality Library of 59 verified real-world cases.
 
 ## Quick install
 
@@ -89,4 +89,4 @@ Tell us what worked and what didn't: [open an issue](https://github.com/luminpdf
 
 Instructions and methodology: [MIT](LICENSE). Reality Library content: [CC BY 4.0](LICENSE-REALITY-LIBRARY.md).
 
-Made by [Lumin](https://www.luminpdf.com). Version 0.1.1.
+Made by [Lumin](https://www.luminpdf.com). Version 0.1.2.
