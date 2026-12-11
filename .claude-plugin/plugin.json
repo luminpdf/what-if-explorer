@@ -1,0 +1,21 @@
+{
+  "name": "what-if-explorer",
+  "version": "0.1.0",
+  "description": "Discover possibilities you haven't considered: what-if questions and niche assumptions grounded in real-world events.",
+  "author": {
+    "name": "Lumin",
+    "url": "https://www.luminpdf.com"
+  },
+  "homepage": "https://github.com/luminpdf/what-if-explorer",
+  "repository": "https://github.com/luminpdf/what-if-explorer",
+  "license": "MIT",
+  "keywords": [
+    "what-if",
+    "assumptions",
+    "reasoning",
+    "decision-making",
+    "critical-thinking",
+    "research",
+    "scenarios"
+  ]
+}

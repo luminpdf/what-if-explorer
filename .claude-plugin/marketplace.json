@@ -1,0 +1,25 @@
+{
+  "name": "what-if-explorer",
+  "owner": {
+    "name": "Lumin",
+    "url": "https://github.com/luminpdf"
+  },
+  "metadata": {
+    "description": "What-if Explorer: explore beyond the obvious.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "what-if-explorer",
+      "source": "./",
+      "description": "Discover possibilities you haven't considered: what-if questions and niche assumptions grounded in real-world events.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "reasoning",
+        "decision-making",
+        "research"
+      ]
+    }
+  ]
+}
