@@ -9,6 +9,7 @@
   "homepage": "https://github.com/luminpdf/what-if-explorer",
   "repository": "https://github.com/luminpdf/what-if-explorer",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "what-if",
     "assumptions",
